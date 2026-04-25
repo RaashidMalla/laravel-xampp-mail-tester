@@ -162,5 +162,5 @@ This project is open-sourced under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  <sub>Built with ❤️ for Laravel developers who just want to know if their emails actually work.</sub>
+  <sub>Built with ❤️ for Laravel developers Raashid who just want to know if their emails actually work.</sub>
 </p>
