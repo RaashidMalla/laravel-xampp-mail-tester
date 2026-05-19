@@ -703,7 +703,7 @@ select{cursor:pointer}
   </div>
   <div class="tip">
     <strong>PHPMailer needed!</strong><br>
-    Download from <a href="https://github.com/PHPMailer/PHPMailer" style="color:var(--accent2)">github.com/PHPMailer</a> and place the 3 files into <code>mailtest/PHPMailer/</code>
+    Download from <a href="https://github.com/PHPMailer/PHPMailer" style="color:var(--accent2)">github.com/PHPMailer</a> and place the 3 files into the<code>mailtest/PHPMailer/</code>
   </div>
 </div>
 </div>
